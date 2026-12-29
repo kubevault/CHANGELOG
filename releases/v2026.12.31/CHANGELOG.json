@@ -1,7 +1,7 @@
 {
   "product_line": "KubeVault",
   "release": "v2026.12.31",
-  "release_date": "2026-12-29T13:42:22.876527916Z",
+  "release_date": "2026-12-29T16:07:30.819627701Z",
   "release_project_url": "https://github.com/kubevault/CHANGELOG",
   "docs_url": "https://kubevault.com/docs/v2026.12.31",
   "kubernetes_version": "1.28+",
@@ -55,6 +55,32 @@
             {
               "SHA": "f20d6ce",
               "Subject": "Prepare for release v0.4.0 (#7)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "url": "github.com/kubevault/installer",
+      "releases": [
+        {
+          "tag": "v2026.12.31",
+          "commits": [
+            {
+              "SHA": "72be2925",
+              "Subject": "Prepare for release v2026.12.31 (#492)"
+            },
+            {
+              "SHA": "d32d39b2",
+              "Subject": "Use helm dependency update in gen-custom-role (#491)"
+            },
+            {
+              "SHA": "29cc2886",
+              "Subject": "Pin busybox init container image to 1.36 (#490)"
+            },
+            {
+              "SHA": "57d35e91",
+              "Subject": "Add cross data center DR settings to the charts (#488)"
             }
           ]
         }

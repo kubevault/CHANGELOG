@@ -28,6 +28,17 @@
 
 
 
+## [kubevault/installer](https://github.com/kubevault/installer)
+
+### [v2026.12.31](https://github.com/kubevault/installer/releases/tag/v2026.12.31)
+
+- [72be2925](https://github.com/kubevault/installer/commit/72be2925) Prepare for release v2026.12.31 (#492)
+- [d32d39b2](https://github.com/kubevault/installer/commit/d32d39b2) Use helm dependency update in gen-custom-role (#491)
+- [29cc2886](https://github.com/kubevault/installer/commit/29cc2886) Pin busybox init container image to 1.36 (#490)
+- [57d35e91](https://github.com/kubevault/installer/commit/57d35e91) Add cross data center DR settings to the charts (#488)
+
+
+
 ## [kubevault/operator](https://github.com/kubevault/operator)
 
 ### [v0.28.0](https://github.com/kubevault/operator/releases/tag/v0.28.0)
