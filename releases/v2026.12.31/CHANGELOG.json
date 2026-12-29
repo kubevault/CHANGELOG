@@ -1,0 +1,176 @@
+{
+  "product_line": "KubeVault",
+  "release": "v2026.12.31",
+  "release_date": "2026-12-29T16:45:38.592471155Z",
+  "release_project_url": "https://github.com/kubevault/CHANGELOG",
+  "docs_url": "https://kubevault.com/docs/v2026.12.31",
+  "kubernetes_version": "1.28+",
+  "projects": [
+    {
+      "url": "github.com/kubevault/apimachinery",
+      "releases": [
+        {
+          "tag": "v0.28.0",
+          "commits": [
+            {
+              "SHA": "52968cb0",
+              "Subject": "Add cross data center DR API for VaultServer (#186)"
+            },
+            {
+              "SHA": "426df389",
+              "Subject": "Update deps"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "url": "github.com/kubevault/cli",
+      "releases": [
+        {
+          "tag": "v0.28.0",
+          "commits": [
+            {
+              "SHA": "0a062f91",
+              "Subject": "Prepare for release v0.28.0 (#242)"
+            },
+            {
+              "SHA": "bd4883ae",
+              "Subject": "Migrate from aws-sdk-go v1 to aws-sdk-go-v2 (#241)"
+            },
+            {
+              "SHA": "87ecbcd4",
+              "Subject": "Make the key stores and generators work for a distributed VaultServer (#239)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "url": "github.com/kubevault/crd-manager",
+      "releases": [
+        {
+          "tag": "v0.4.0",
+          "commits": [
+            {
+              "SHA": "f20d6ce",
+              "Subject": "Prepare for release v0.4.0 (#7)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "url": "github.com/kubevault/installer",
+      "releases": [
+        {
+          "tag": "v2026.12.31",
+          "commits": [
+            {
+              "SHA": "72be2925",
+              "Subject": "Prepare for release v2026.12.31 (#492)"
+            },
+            {
+              "SHA": "d32d39b2",
+              "Subject": "Use helm dependency update in gen-custom-role (#491)"
+            },
+            {
+              "SHA": "29cc2886",
+              "Subject": "Pin busybox init container image to 1.36 (#490)"
+            },
+            {
+              "SHA": "57d35e91",
+              "Subject": "Add cross data center DR settings to the charts (#488)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "url": "github.com/kubevault/kubevault",
+      "releases": [
+        {
+          "tag": "v2026.12.31",
+          "commits": [
+            {
+              "SHA": "d50df94",
+              "Subject": "Prepare for release v2026.12.31 (#535)"
+            },
+            {
+              "SHA": "d94d553",
+              "Subject": "Add cross data center DR guide for VaultServer (#527)"
+            },
+            {
+              "SHA": "bbdc1d6",
+              "Subject": "Update docs for kubevault/operator@2b86f9ae (#531)"
+            },
+            {
+              "SHA": "edda90c",
+              "Subject": "Update docs for kubevault/unsealer@686116be (#530)"
+            },
+            {
+              "SHA": "dfa00a3",
+              "Subject": "docs: use Sigilr 2.7.4 (#528)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "url": "github.com/kubevault/operator",
+      "releases": [
+        {
+          "tag": "v0.28.0",
+          "commits": [
+            {
+              "SHA": "55b56d43c",
+              "Subject": "Prepare for release v0.28.0 (#256)"
+            },
+            {
+              "SHA": "5d2e8d56c",
+              "Subject": "Migrate from aws-sdk-go v1 to aws-sdk-go-v2 (#255)"
+            },
+            {
+              "SHA": "2b86f9ae8",
+              "Subject": "Fix orphaned finalizers when SecretEngine or VaultServer is already deleted (#254)"
+            },
+            {
+              "SHA": "dddcdd3a5",
+              "Subject": "Fix PKI SecretEngine URL config, SecretAccessRequest roleRef fallback, and PKIRole SecretRoleBinding (#253)"
+            },
+            {
+              "SHA": "535a7df92",
+              "Subject": "Add cross data center DR for VaultServer (#250)"
+            },
+            {
+              "SHA": "da286b34e",
+              "Subject": "Load bundled plugin config for Sigilr 2.7+ images (#249)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "url": "github.com/kubevault/unsealer",
+      "releases": [
+        {
+          "tag": "v0.28.0",
+          "commits": [
+            {
+              "SHA": "b9f8d0ba",
+              "Subject": "Migrate from aws-sdk-go v1 to aws-sdk-go-v2 (#170)"
+            },
+            {
+              "SHA": "686116be",
+              "Subject": "Update deps"
+            },
+            {
+              "SHA": "0b6a5c34",
+              "Subject": "Add cross data center DR support (#169)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
