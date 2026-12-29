@@ -39,6 +39,18 @@
 
 
 
+## [kubevault/kubevault](https://github.com/kubevault/kubevault)
+
+### [v2026.12.31](https://github.com/kubevault/kubevault/releases/tag/v2026.12.31)
+
+- [d50df94](https://github.com/kubevault/kubevault/commit/d50df94) Prepare for release v2026.12.31 (#535)
+- [d94d553](https://github.com/kubevault/kubevault/commit/d94d553) Add cross data center DR guide for VaultServer (#527)
+- [bbdc1d6](https://github.com/kubevault/kubevault/commit/bbdc1d6) Update docs for kubevault/operator@2b86f9ae (#531)
+- [edda90c](https://github.com/kubevault/kubevault/commit/edda90c) Update docs for kubevault/unsealer@686116be (#530)
+- [dfa00a3](https://github.com/kubevault/kubevault/commit/dfa00a3) docs: use Sigilr 2.7.4 (#528)
+
+
+
 ## [kubevault/operator](https://github.com/kubevault/operator)
 
 ### [v0.28.0](https://github.com/kubevault/operator/releases/tag/v0.28.0)
