@@ -1,11 +1,29 @@
 {
   "product_line": "KubeVault",
   "release": "v2026.12.31",
-  "release_date": "2026-12-29T12:54:24.533264912Z",
+  "release_date": "2026-12-29T12:54:35.634486746Z",
   "release_project_url": "https://github.com/kubevault/CHANGELOG",
   "docs_url": "https://kubevault.com/docs/v2026.12.31",
   "kubernetes_version": "1.28+",
   "projects": [
+    {
+      "url": "github.com/kubevault/apimachinery",
+      "releases": [
+        {
+          "tag": "v0.28.0",
+          "commits": [
+            {
+              "SHA": "52968cb0",
+              "Subject": "Add cross data center DR API for VaultServer (#186)"
+            },
+            {
+              "SHA": "426df389",
+              "Subject": "Update deps"
+            }
+          ]
+        }
+      ]
+    },
     {
       "url": "github.com/kubevault/unsealer",
       "releases": [

@@ -1,6 +1,15 @@
 # KubeVault v2026.12.31 (2026-12-29)
 
 
+## [kubevault/apimachinery](https://github.com/kubevault/apimachinery)
+
+### [v0.28.0](https://github.com/kubevault/apimachinery/releases/tag/v0.28.0)
+
+- [52968cb0](https://github.com/kubevault/apimachinery/commit/52968cb0) Add cross data center DR API for VaultServer (#186)
+- [426df389](https://github.com/kubevault/apimachinery/commit/426df389) Update deps
+
+
+
 ## [kubevault/unsealer](https://github.com/kubevault/unsealer)
 
 ### [v0.28.0](https://github.com/kubevault/unsealer/releases/tag/v0.28.0)
