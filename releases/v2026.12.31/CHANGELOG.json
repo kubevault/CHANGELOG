@@ -1,0 +1,32 @@
+{
+  "product_line": "KubeVault",
+  "release": "v2026.12.31",
+  "release_date": "2026-12-29T12:54:24.533264912Z",
+  "release_project_url": "https://github.com/kubevault/CHANGELOG",
+  "docs_url": "https://kubevault.com/docs/v2026.12.31",
+  "kubernetes_version": "1.28+",
+  "projects": [
+    {
+      "url": "github.com/kubevault/unsealer",
+      "releases": [
+        {
+          "tag": "v0.28.0",
+          "commits": [
+            {
+              "SHA": "b9f8d0ba",
+              "Subject": "Migrate from aws-sdk-go v1 to aws-sdk-go-v2 (#170)"
+            },
+            {
+              "SHA": "686116be",
+              "Subject": "Update deps"
+            },
+            {
+              "SHA": "0b6a5c34",
+              "Subject": "Add cross data center DR support (#169)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
