@@ -10,6 +10,16 @@
 
 
 
+## [kubevault/cli](https://github.com/kubevault/cli)
+
+### [v0.28.0](https://github.com/kubevault/cli/releases/tag/v0.28.0)
+
+- [0a062f91](https://github.com/kubevault/cli/commit/0a062f91) Prepare for release v0.28.0 (#242)
+- [bd4883ae](https://github.com/kubevault/cli/commit/bd4883ae) Migrate from aws-sdk-go v1 to aws-sdk-go-v2 (#241)
+- [87ecbcd4](https://github.com/kubevault/cli/commit/87ecbcd4) Make the key stores and generators work for a distributed VaultServer (#239)
+
+
+
 ## [kubevault/crd-manager](https://github.com/kubevault/crd-manager)
 
 ### [v0.4.0](https://github.com/kubevault/crd-manager/releases/tag/v0.4.0)

@@ -1,7 +1,7 @@
 {
   "product_line": "KubeVault",
   "release": "v2026.12.31",
-  "release_date": "2026-12-29T13:16:19.237543061Z",
+  "release_date": "2026-12-29T13:24:01.918932995Z",
   "release_project_url": "https://github.com/kubevault/CHANGELOG",
   "docs_url": "https://kubevault.com/docs/v2026.12.31",
   "kubernetes_version": "1.28+",
@@ -19,6 +19,28 @@
             {
               "SHA": "426df389",
               "Subject": "Update deps"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "url": "github.com/kubevault/cli",
+      "releases": [
+        {
+          "tag": "v0.28.0",
+          "commits": [
+            {
+              "SHA": "0a062f91",
+              "Subject": "Prepare for release v0.28.0 (#242)"
+            },
+            {
+              "SHA": "bd4883ae",
+              "Subject": "Migrate from aws-sdk-go v1 to aws-sdk-go-v2 (#241)"
+            },
+            {
+              "SHA": "87ecbcd4",
+              "Subject": "Make the key stores and generators work for a distributed VaultServer (#239)"
             }
           ]
         }
