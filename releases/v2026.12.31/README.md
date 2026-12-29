@@ -10,6 +10,14 @@
 
 
 
+## [kubevault/crd-manager](https://github.com/kubevault/crd-manager)
+
+### [v0.4.0](https://github.com/kubevault/crd-manager/releases/tag/v0.4.0)
+
+- [f20d6ce](https://github.com/kubevault/crd-manager/commit/f20d6ce) Prepare for release v0.4.0 (#7)
+
+
+
 ## [kubevault/unsealer](https://github.com/kubevault/unsealer)
 
 ### [v0.28.0](https://github.com/kubevault/unsealer/releases/tag/v0.28.0)

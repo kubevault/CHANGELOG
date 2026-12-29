@@ -1,7 +1,7 @@
 {
   "product_line": "KubeVault",
   "release": "v2026.12.31",
-  "release_date": "2026-12-29T12:54:35.634486746Z",
+  "release_date": "2026-12-29T13:16:19.237543061Z",
   "release_project_url": "https://github.com/kubevault/CHANGELOG",
   "docs_url": "https://kubevault.com/docs/v2026.12.31",
   "kubernetes_version": "1.28+",
@@ -19,6 +19,20 @@
             {
               "SHA": "426df389",
               "Subject": "Update deps"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "url": "github.com/kubevault/crd-manager",
+      "releases": [
+        {
+          "tag": "v0.4.0",
+          "commits": [
+            {
+              "SHA": "f20d6ce",
+              "Subject": "Prepare for release v0.4.0 (#7)"
             }
           ]
         }
